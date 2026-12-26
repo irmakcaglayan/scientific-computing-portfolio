@@ -10,7 +10,6 @@
 
 Turkish narration with English subtitles (1.5 minutes). The cover is an AI-generated illustration.
 
-![Dimuon mass spectrum](results/mass_spectrum.png)
 
 ## Objective
 
@@ -83,6 +82,8 @@ Two unit tests cover a case with a known answer and a real CMS event.
 - Comparing opposite-charge and same-charge pairs helps to separate resonances from background.
 - A passing test does not prove that the code is correct. Changing a sign in the formula broke the real-event test but not the back-to-back test because its total momentum is zero.
 - A correct formula can still give inaccurate results when it subtracts two large and nearly equal rounded numbers.
+
+![Dimuon mass spectrum](results/mass_spectrum.png)
 
 ## References
 
