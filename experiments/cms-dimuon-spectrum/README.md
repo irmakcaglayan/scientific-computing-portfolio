@@ -6,6 +6,12 @@
 
 ![Dimuon mass spectrum](results/mass_spectrum.png)
 
+## Video
+
+[![Watch the video](https://i.ytimg.com/vi/yIN1eyZt0bo/maxresdefault.jpg)](https://youtu.be/yIN1eyZt0bo)
+
+Turkish narration with English subtitles (1.5 minutes). The cover is an AI-generated illustration.
+
 ## Objective
 
 Can invariant masses calculated from public CMS data show the known J/ψ, Υ and Z resonances and agree with the masses provided in the dataset?
