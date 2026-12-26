@@ -57,6 +57,8 @@ The dataset has 63,946 opposite-charge and 36,054 same-charge pairs. The table c
 
 A smaller peak near 3.7 GeV is consistent with the ψ(2S), which has a PDG mass of 3.6861 GeV [2].
 
+![Dimuon mass spectrum](results/mass_spectrum.png)
+
 ## Validation
 
 | Difference from the dataset mass | Value |
@@ -83,7 +85,6 @@ Two unit tests cover a case with a known answer and a real CMS event.
 - A passing test does not prove that the code is correct. Changing a sign in the formula broke the real-event test but not the back-to-back test because its total momentum is zero.
 - A correct formula can still give inaccurate results when it subtracts two large and nearly equal rounded numbers.
 
-![Dimuon mass spectrum](results/mass_spectrum.png)
 
 ## References
 
